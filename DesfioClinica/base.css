@@ -1,0 +1,100 @@
+html, body {
+    margin: 0;    
+}
+body {
+    background-color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+}
+
+.wrapper {
+    width: 1200px;
+    display: flex;
+    margin: 0 auto;
+    background-color: aquamarine;
+}
+.main {
+    display: flex;
+    flex-flow: column;
+    width: 85%;
+}
+.menu {
+    width: 15%;
+    background-color: aqua;
+    padding: 10px 20px 0px;
+}
+
+.menu ul {
+    list-style-type: none; 
+}
+
+li {
+    padding-top: 15px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.header {
+    background-color:#6d8ce8;
+    min-height: 150px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.texto-logo {
+    color: #f1f1f1;
+    font-size: 250%;
+    padding: 10px 100px;
+}
+
+.img-dente {
+    width: 15%;
+}
+.content {
+    background-color: white;
+    min-height: 300px;
+    padding: 20px;
+}
+
+.tabela {
+    width: 100%;
+    border-collapse: collapse; 
+    margin-top: 20px;
+    font-family: sans-serif;
+}
+
+.tabela th, .tabela td {
+    border: 1px solid #ddd; 
+    padding: 12px;          
+    text-align: left;
+}
+
+.tabela thead {
+    background-color: aqua; 
+    color: #333;
+}
+
+
+.tabela tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.contatos {
+    display: flex;
+    justify-content: space-between;
+}
+
+form {
+    padding-left: 15px;
+}
+.footer {
+    background-color: #6d8ce8;
+    min-height: 150px;
+    text-align: center;
+    padding-top: 5%;
+    color: #f1f1f1;
+    font-size: bold;
+}
